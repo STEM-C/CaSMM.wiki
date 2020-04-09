@@ -1,18 +1,17 @@
-Link to the original compile server - https://github.com/spaceneedle/Chromeduino
-Link to our compile server - 
-Link to our deployed compiler - http://104.248.62.207:3000/
+Link to the original compile server - https://github.com/spaceneedle/Chromeduino <br>
+Link to our compile server - <br>
+Link to our deployed compiler - http://104.248.62.207:3000/ <br>
 
 
-How to use: 
-
+<br>
 Requests must be sent in the following format: 
 
-{
-	"board": "board_name",
-	"sketch": "void setup(){} void loop(){}"
-}
+{ <br>
+	"board": "board_name", <br>
+	"sketch": "void setup(){} void loop(){}" <br>
+} <br>
 
-POST http://167.99.158.249:3000/compile
+POST http://174.138.32.52:3000/compile
 
 
 This will return a response with fields “success”, “hex”, and “stderr”. Hex is returned as a base64 encoded string.
